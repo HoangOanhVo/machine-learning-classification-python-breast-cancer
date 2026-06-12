@@ -23,3 +23,5 @@ Dự án này ứng dụng machine learning để phân loại các trường h�
 ## Mô hình
 - Logistic Regression (Logit)
 - Random Forest
+- SMOTE
+- Random Undersampling
