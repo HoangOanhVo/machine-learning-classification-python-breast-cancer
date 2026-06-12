@@ -1,0 +1,6 @@
+# Yêu cầu cài đặt các thư viện cần thiết cho việc xây dựng mô hình phân loại
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Imbalanced-learn
