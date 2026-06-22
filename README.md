@@ -1,4 +1,3 @@
-</> Markdown
 # Breast Cancer Classification using machine learning - Phân loại ung thư vú bằng học máy
 
 ## Tổng quan
